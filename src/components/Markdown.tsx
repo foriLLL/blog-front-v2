@@ -100,9 +100,6 @@ const Markdown = (props: ReactMarkdownOptions) => (
             alt={alt}
             style={{
               maxWidth: '100%',
-              display: 'block',
-              marginTop: '16px',
-              marginBottom: '16px',
               ...style,
             }}
             {...rest}
